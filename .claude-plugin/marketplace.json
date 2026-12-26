@@ -1,0 +1,15 @@
+{
+  "name": "9pic-ai",
+  "owner": {
+    "name": "9Pic AI",
+    "url": "https://9pic.ai"
+  },
+  "description": "9Pic AI's plugin for Claude.",
+  "plugins": [
+    {
+      "name": "9pic-ai",
+      "source": "./",
+      "description": "Run your 9Pic AI event photo galleries, race results and certificates from Claude."
+    }
+  ]
+}

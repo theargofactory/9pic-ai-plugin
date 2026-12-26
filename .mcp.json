@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "9pic-ai": {
+      "type": "http",
+      "url": "https://mcp.9pic.ai/mcp"
+    }
+  }
+}

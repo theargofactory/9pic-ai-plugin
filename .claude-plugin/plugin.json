@@ -1,0 +1,25 @@
+{
+  "name": "9pic-ai",
+  "displayName": "9Pic AI",
+  "version": "0.1.18",
+  "description": "Manage 9Pic AI events, photo sources, processing and gallery publication from chat, import race results into Certify and Flow, set and publish certificate designs from templates or your own artwork, set up the finisher frame, and check your account, existing plan and event analytics.",
+  "author": {
+    "name": "9Pic AI",
+    "url": "https://9pic.ai"
+  },
+  "homepage": "https://docs.9pic.ai/integrations/ai-assistants/claude",
+  "repository": "https://github.com/theargofactory/9pic-ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "event photos",
+    "photo gallery",
+    "race results",
+    "certificates",
+    "events"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.9pic.ai/integrations/ai-assistants/claude",
+  "supportUrl": "https://9pic.ai/support/",
+  "privacyPolicyUrl": "https://9pic.ai/privacy/",
+  "termsOfServiceUrl": "https://9pic.ai/terms-and-conditions/"
+}
