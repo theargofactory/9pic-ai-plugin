@@ -1,8 +1,8 @@
 {
   "name": "9pic-ai",
   "displayName": "9Pic AI",
-  "version": "0.1.22",
-  "description": "Manage 9Pic AI events, photo sources, processing and gallery publication from chat, connect race results from a built-in timing connection, set and publish certificate designs from templates or your own artwork, set up the finisher frame, and check your account, existing plan and event analytics.",
+  "version": "0.1.23",
+  "description": "Manage 9Pic AI events, photo sources, processing and gallery publication from chat, connect race results from a built-in timing connection, set and publish certificate designs from templates or your own artwork, set up the finisher frame, and check your account, existing plan and event analytics. Selfie search creates face data from event photos: before processing them, Claude asks the organiser to confirm that the people photographed have been told, for example at registration or by signs at the event, and offers notice wording.",
   "author": {
     "name": "9Pic AI",
     "url": "https://9pic.ai"

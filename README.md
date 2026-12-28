@@ -47,7 +47,12 @@ the same as in the dashboard. Photo processing uses credits your account already
 - The plugin contains no code, hooks or local servers, and doesn't ask Claude to run any.
   It connects to one server, `https://mcp.9pic.ai/mcp`, which 9Pic AI operates.
 - Processing photos with selfie search turned on creates face data for the people in
-  them. The preview comes first, and nothing runs until you confirm.
+  them, used only to search that event. 9Pic AI doesn't tell those people; the organiser
+  must. Before processing starts, Claude asks you to confirm that they have been told, for
+  example in the registration form or on signs at the event, and offers notice wording. If
+  they haven't been told, Claude doesn't process photos with selfie search on.
+- Before a selfie search on the event page, the person searching sees a notice about how
+  their selfie is used.
 - Claude sends that server only the requests needed for what you ask, signed in as
   you. Your conversations, chat history and other files are not sent.
 - To use your own certificate artwork, the image goes to a one-time 9Pic AI upload link
