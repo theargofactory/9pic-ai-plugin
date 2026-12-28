@@ -1,5 +1,5 @@
 ---
-name: 9pic-ai
+name: "9pic-ai"
 description: Use when the user wants to connect their 9Pic AI account, identify their account, choose an organisation, manage events and gallery settings, add photo sources, import or process photos, publish or unpublish galleries, check operation limits, read event analytics, import race results from Excel or CSV files into Certify or Flow, set certificate designs from ready-made templates or their own artwork, set up the finisher frame and its video option, or publish certificates.
 ---
 
