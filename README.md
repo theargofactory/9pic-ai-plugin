@@ -14,6 +14,8 @@ uses your 9Pic AI account to do it.
   the event page.
 - Import race results from Excel (.xlsx) or CSV into Certify certificates and Flow
   participant reels.
+- Connect a race from your built-in timing connection, where your organisation has one,
+  so results come in without a file.
 - Set certificate designs from ready-made templates or your own artwork, and publish
   certificates.
 - Set up the finisher frame, where participants put their official result on their own
