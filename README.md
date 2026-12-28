@@ -46,15 +46,20 @@ your account already has. The plugin never buys credits or plans.
 
 ## What it runs and sends
 
-- The plugin contains no code, hooks or local servers. It connects to one server,
-  `https://mcp.9pic.ai/mcp`, which 9Pic AI operates.
+- The plugin connects to one server, `https://mcp.9pic.ai/mcp`, which 9Pic AI operates. It
+  has no hooks or local servers.
+- It contains one script, `skills/9pic-ai/scripts/prepare_results.py`. Claude runs it only
+  when you ask to import a results file, in Claude's code environment or on your
+  computer, not on the 9Pic AI server. It reads the file you chose and writes the
+  prepared rows to a `.batches.json` file. It makes no network calls and runs nothing
+  from your file. It needs Python 3.10 or later and, for .xlsx files, the openpyxl
+  package; Claude asks before installing that.
 - Processing photos with selfie search turned on creates face data for the people in
   them. The preview comes first, and nothing runs until you confirm.
 - Claude sends that server only the requests needed for what you ask, signed in as
   you. Your conversations, chat history and other files are not sent.
-- For results import, the server provides a small script that reads your file where it
-  is, in Claude's code environment or on your computer. Claude agrees the column
-  mapping with you and sends only the result rows you approve (names, bib numbers,
+- For results import, the bundled script reads your file where it is. Claude agrees the
+  column mapping with you and sends only the result rows you approve (names, bib numbers,
   categories and times), not the file. Staged rows are kept for 24 hours unless you
   confirm the import.
 - To use your own certificate artwork, the image goes to a one-time 9Pic AI upload link
