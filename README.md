@@ -79,6 +79,6 @@ Help: https://9pic.ai/support/
 
 ## Licence
 
-The files in this plugin are MIT licensed, except the 9Pic AI name, logo and icon
-(`.claude-plugin/icon.png`, see `ICON-LICENSE.txt`). Those belong to Argo Solutions Infotech Private Limited and are not licensed
-for reuse. The 9Pic AI service is covered by the terms above.
+The files in this plugin are MIT licensed, except the 9Pic AI name, logo and icon. Those
+belong to Argo Solutions Infotech Private Limited and are not licensed for reuse. The
+9Pic AI service is covered by the terms above.
