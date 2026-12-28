@@ -1,8 +1,8 @@
 {
   "name": "9pic-ai",
   "displayName": "9Pic AI",
-  "version": "0.1.21",
-  "description": "Manage 9Pic AI events, photo sources, processing and gallery publication from chat, import race results into Certify and Flow, set and publish certificate designs from templates or your own artwork, set up the finisher frame, and check your account, existing plan and event analytics.",
+  "version": "0.1.22",
+  "description": "Manage 9Pic AI events, photo sources, processing and gallery publication from chat, connect race results from a built-in timing connection, set and publish certificate designs from templates or your own artwork, set up the finisher frame, and check your account, existing plan and event analytics.",
   "author": {
     "name": "9Pic AI",
     "url": "https://9pic.ai"
