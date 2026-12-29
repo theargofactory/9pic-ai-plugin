@@ -1,7 +1,7 @@
 {
   "name": "9pic-ai",
   "displayName": "9Pic AI",
-  "version": "0.1.24",
+  "version": "0.1.25",
   "description": "Run your 9Pic AI event photo galleries, race results and certificates from Claude. Import and process photos, connect live timing, design and publish certificates, set up the finisher frame, and check your plan and analytics. Selfie search creates face data from event photos: before processing them, Claude asks the organiser to confirm that the people photographed have been told, for example at registration or by signs at the event.",
   "author": {
     "name": "9Pic AI",

@@ -29,13 +29,8 @@ credits, and ask before changes participants can see.
 
 ## Set up
 
-1. Install the plugin. In Claude Code, run:
-
-   ```
-   /plugin install 9pic-ai --marketplace theargofactory/9pic-ai-plugin
-   ```
-
-2. Connect 9Pic AI from the plugin's Connectors tab (in Claude Code, run `/mcp`).
+1. Add the plugin from the Claude directory.
+2. Connect 9Pic AI from the plugin's Connectors tab.
 3. Sign in with the account you use for the 9Pic AI dashboard.
 4. Try: "List my 9Pic AI organisations."
 
@@ -45,7 +40,7 @@ the same as in the dashboard. Photo processing uses credits your account already
 ## What it runs and sends
 
 - The plugin contains no code, hooks or local servers, and doesn't ask Claude to run any.
-  It connects to one server, `https://mcp.9pic.ai/mcp`, which 9Pic AI operates.
+  It connects to one server, the hosted 9Pic AI connector, which 9Pic AI operates.
 - Processing photos with selfie search turned on creates face data for the people in
   them, used only to search that event. 9Pic AI doesn't tell those people; the organiser
   must. Before processing starts, Claude asks you to confirm that they have been told, for
@@ -58,8 +53,8 @@ the same as in the dashboard. Photo processing uses credits your account already
 - To use your own certificate artwork, the image goes to a one-time 9Pic AI upload link
   that expires after 15 minutes. You open the link and pick the file yourself.
 
-Privacy policy: https://9pic.ai/privacy/ (section 2.6 covers AI assistants).
-Terms: https://9pic.ai/terms-and-conditions/
+The privacy policy and terms are linked from the plugin's directory listing. Section 2.6 of
+the privacy policy covers AI assistants.
 
 ## What Claude receives
 
@@ -69,11 +64,10 @@ Terms: https://9pic.ai/terms-and-conditions/
 
 ## Support
 
-Docs: https://docs.9pic.ai/integrations/ai-assistants/claude
-Help: https://9pic.ai/support/
+The documentation and support pages are linked from the plugin's directory listing.
 
 ## Licence
 
 The files in this plugin are MIT licensed, except the 9Pic AI name, logo and icon. Those
 belong to Argo Solutions Infotech Private Limited and are not licensed for reuse. The
-9Pic AI service is covered by the terms above.
+9Pic AI service is covered by the 9Pic AI terms and conditions.
