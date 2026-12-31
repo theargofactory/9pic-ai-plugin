@@ -17,6 +17,8 @@ uses your 9Pic AI account to do it.
   dashboard as CSV; Claude gives you the page.
 - Set certificate designs from ready-made templates or your own artwork, and publish
   certificates.
+- Upload event images and set the photo watermark, event page banner, event card,
+  landing page and Buzz frames, each with a preview before it is saved.
 - Set up the finisher frame, where participants put their official result on their own
   race photo and share it as an image or a short video.
 - Choose not to store processed photos (Business and Enterprise), after a preview of
@@ -50,8 +52,9 @@ the same as in the dashboard. Photo processing uses credits your account already
   their selfie is used.
 - Claude sends that server only the requests needed for what you ask, signed in as
   you. Your conversations, chat history and other files are not sent.
-- To use your own certificate artwork, the image goes to a one-time 9Pic AI upload link
-  that expires after 15 minutes. You open the link and pick the file yourself.
+- To use your own image, such as certificate artwork, a watermark or a banner, it goes to
+  a one-time 9Pic AI upload link that expires after 15 minutes. You open the link and pick
+  the file yourself.
 
 The privacy policy and terms are linked from the plugin's directory listing. Section 2.6 of
 the privacy policy covers AI assistants.
